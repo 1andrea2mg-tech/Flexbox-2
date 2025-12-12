@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {box-sizing:border-box;margin: 0;}
+
+        #contenedor {justify-content:space-between; height: 300px;border: 2px solid blue;background-color: aqua;display: flex;align-items:stretch;flex-wrap: wrap;}
+
+        .hijo {background-color: darksalmon;border: 2px dotted red;}
+
+        #h1 {width: 100%;}
+        #h2,#h3 {width: 50%;}
+
+        header {height:200px;display:flex;justify-content: center;align-items: center;background-image: url(https://img.freepik.com/foto-gratis/trabajador-servicio-coche-musculoso-reparando-vehiculo_146671-19605.jpg?semt=ais_hybrid&w=740&q=80);background-size: cover;}
+
+        nav {background-color: coral;padding: 10px;display: flex;justify-content: space-around;}
+        nav a {text-decoration: none;color: white;text-shadow: 3px 3px 3px black;}
+        nav a:hover {font-weight: bold;}
+        nav a:active {font-weight: bold;color: burlywood;}
+
+        #contenedor-quienes-somos {display: flex;border: 2px solid brown;justify-content: space-around;}
+
+        #texto-quienes-somos, #imagen-quienes-somos {width: 40%;}
+
+        .titulo {font-family: Arial, Helvetica, sans-serif;text-align: center;text-shadow: 3px 3px 3px rosybrown;font-size: 2em;}
+        
+        #nuestros-clientes {background-color:burlywood;}
+
+        section {padding: 10px;}
+
+        #contenedor-nuestros-clientes {display: flex;border: 2px solid chocolate;justify-content: space-around;}
+
+        .cliente img {width: 33%;border-radius: 50%;}
+        .cliente {box-shadow: 3px 3px 3px black;width:25%;background-color: white;border-radius:5px;text-align: center;}
+        .cliente p {font-style: italic;}
+
+        #contenedor-donde-estamos {display: flex;justify-content: space-around;}
+
+        footer {display: flex;background-color: rgb(209, 167, 111);padding: 30px;justify-content: space-around;}
+        footer div {width: 30%;}
+        footer div h2 {text-align: center;font-family: Arial, Helvetica, sans-serif;color:saddlebrown;text-shadow: 3px 3px 3px white;}
+        footer a {text-decoration: none;color: chocolate;}
+
+        #nuestros-servicios {background-color: burlywood;}
+        #contenedor-nuestros-servicios {border: 2px solid brown ;display: flex;padding: 10px;flex-wrap: wrap;justify-content: space-around;}
+        
+        .servicio {width: 30%;border: 2px solid brown;text-align: center;}
+        .servicio img {width: 50%;}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Talleres Bosco</h1>
+    </header>
+    <nav>
+        <a class="item-menu" href="#quienes-somos">
+            Quienes somos
+        </a>
+         <a class="item-menu" href="#donde-estamos">
+            Donde estamos
+         </a>
+         <a class="item-menu" href="#">
+            Que hacemos
+         </a>
+         <a class="item-menu" href="#">
+            Contacto
+         </a>
+    </nav>
+    <!--Quienes Somos-->
+    <section id="quienes-somos">
+        <h1 class="titulo">Quienes somos</h1>
+        <div id="contenedor-quienes-somos">
+            <p id="texto-quienes-somos">Somos una empresa de Alcazar de San Juan,fundada en 1995 por Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque consectetur expedita reiciendis neque dicta architecto nostrum aperiam repellendus, blanditiis praesentium quia numquam commodi laboriosam accusantium, sit distinctio mollitia dignissimos aliquid.</p>
+            <img id="imagen-quienes-somos" src="https://img.freepik.com/fotos-premium/grupo-personas-trabajando-taller-carpinteria_116407-4651.jpg" alt="">
+        </div>
+    </section>
+    <section id="nuestros-clientes">
+        <h1 class="titulo">Nuestros Clientes</h1>
+        <div id="contenedor-nuestros-clientes">
+            <div class="cliente">
+                <img src="images/las-10-cualidades-de-una-persona-mas-valoradas-0_ai1.jpg" alt="">
+                <p>Son los mejores y mas baratos</p>
+            </div>
+             <div class="cliente">
+                <img src="images/las-10-cualidades-de-una-persona-mas-valoradas-0_ai1.jpg" alt="">
+                <p>Son los mejores y mas baratos</p>
+            </div>
+             <div class="cliente">
+                <img src="images/las-10-cualidades-de-una-persona-mas-valoradas-0_ai1.jpg" alt="">
+                <p>Son los mejores y mas baratos</p>
+            </div>
+        </div>
+    </section>
+    <!--FIN DE SECCION NUESTROS CLIENTES-->
+    <!--SECCION DONDE ESTAMOS-->
+     <section id="donde-estamos">
+        <h1 class="titulo">Donde estamos</h1>
+        <div id="contenedor-donde-estamos">
+            <div id="tecto-donde-estamos">
+                <p>Estamos en Avda de los institutos S/N</p>
+                <p>13600 Alcazar de San Juan</p>
+                <p>Ciudad Real (España)</p>
+            </div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1681.2661489709822!2d-3.219725050209527!3d39.391196398433394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd69af036cec6af9%3A0x3cb32e283081ecee!2sIES%20Juan%20Bosco!5e0!3m2!1ses!2ses!4v1765355015682!5m2!1ses!2ses" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+    <!--FIN DE SECCION DONDE ESTAMOS-->
+    <!--seccion de nuestros servicios-->
+    <section id="nuestros-servicios">
+        <h1 class="titulo">
+            Nuestros servicios
+        </h1>
+        <div id="contenedor-nuestros-servicios">
+            <div class="servicio">
+                <p>Equilibrado de Ruedas</p>
+                <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+            </div>
+            <div class="servicio">
+                <p>Cambio de Aceite</p>
+                <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+            </div>
+            <div class="servicio">
+                <p>Chapa de pintura</p>
+                <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+            </div>
+            <div class="servicio">
+                <p>Respuestos</p>
+                <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+            </div>
+            <div class="servicio">
+                <p>Cambio de chasis</p>
+                <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+            </div>
+            <div class="servicio">
+                <p>Centralitas</p>
+                <img src="images/llantacars-2019-11-800x823.jpg" alt="">
+            </div>
+        </div>
+    </section>
+    <!--Fin de seccion de nuestros servicios-->
+    <footer>
+        <div id="redes-sociales">
+            <h2>Redes sociales</h2>
+            <ul>
+                <li><a href="http://www.facebook.com/talleresbosco">Facebook</a></li>
+                <li><a href="http://www.twitter.com/talleresbosco">Twitter</a></li>
+                <li><a href="http://www.instagram.com/talleresbosco">Instagram</a></li>
+            </ul>
+        </div>
+        <div id="contacto">
+            <h2>Contacto</h2>
+            <p>
+            <a href="tel:926-542-109">926-542-109</a>
+            </p>
+            <p>
+            <a href="mailto:talleresbosco@gmail.com">Email:talleresbosco@gmail.com</a>
+            </p>
+            <p>
+            Dirección: avda. Los institutos s/n
+            </p>
+        </div>
+        <div id="aviso-legal">
+            <h2>Aviso Legal</h2>
+            <p>Todo el contenido esta protegido por copyright y todo es propiedad de Talleres Bosco.</p>
+        </div>
+    </footer>
+</body>
+</html>
